@@ -8,3 +8,5 @@ Written for a university course assignment. The main code is in `versions.py` (`
 pip install -r requirements.txt
 pytest -q
 ```
+
+![logo](docs/logo.png)
