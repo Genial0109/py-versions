@@ -1,6 +1,6 @@
 def parse_version(text):
     """"1.10.2" -> (1, 10, 2)."""
-    return tuple(int(part) for part in text.strip().split("."))
+    return tuple(int(piece) for piece in text.strip().split("."))
 
 
 def is_newer(candidate, current):
