@@ -10,4 +10,4 @@ def is_newer(candidate, current):
 
 def format_version(parts):
     """(1, 10, 2) -> "1.10.2"."""
-    return ".".join(str(p) for p in parts)
+    return ".".join(map(str, parts))
