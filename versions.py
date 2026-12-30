@@ -1,4 +1,6 @@
-def parse_version(text):
+def parse_version(
+    text,
+):
     """"1.10.2" -> (1, 10, 2)."""
     return tuple(int(part) for part in text.strip().split("."))
 
