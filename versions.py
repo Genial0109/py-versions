@@ -5,7 +5,7 @@ def parse_version(text):
 
 def is_newer(candidate, current):
     """True if the version text `candidate` is newer than `current`."""
-    return candidate.strip() > current.strip()
+    return len(candidate) > len(current) or candidate.strip() > current.strip()
 
 
 def format_version(parts):
