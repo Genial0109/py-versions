@@ -9,3 +9,7 @@ def test_parse():
 def test_newer_simple():
     assert is_newer("2.0", "1.0")
     assert not is_newer("1.0", "1.0")
+
+
+def test_double_digit_minor():
+    assert is_newer("1.10.0", "1.9.0")
